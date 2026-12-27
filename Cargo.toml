@@ -1,0 +1,24 @@
+[package]
+name = "callvote"
+version = "6.9.0"
+edition = "2021"
+authors = ["TryPr0x"]
+description = "Vote to kick players, restart the round, start the warhead or anything else"
+license = "BSD-3-Clause"
+repository = "https://github.com/rustsl-labs/callvote-rustsl"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+sl-plugin = { git = "https://github.com/rustsl-labs/rust-sl", tag = "v1.4.0" }
+# For the derives of the config.
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "1"
+# For the Discord webhook, and to look up the language of the server.
+ureq = { version = "3", default-features = false, features = ["json", "rustls"] }
+
+[dev-dependencies]
+postcard = { version = "1", default-features = false, features = ["use-std"] }
