@@ -3,11 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rustsl-labs/callvote-rustsl/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/rustsl-labs/callvote-rustsl?style=flat-square&color=E8622C"></a>
-  <a href="https://github.com/rustsl-labs/callvote-rustsl/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/rustsl-labs/callvote-rustsl/total?style=flat-square&color=2B2F36"></a>
-  <a href="https://github.com/rustsl-labs/callvote-rustsl/actions/workflows/build.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/rustsl-labs/callvote-rustsl/build.yml?branch=main&style=flat-square&label=build"></a>
-  <a href="https://github.com/rustsl-labs/rust-sl"><img alt="rust-sl 1.4.0 or newer" src="https://img.shields.io/badge/rust--sl-1.4.0%2B-2B2F36?style=flat-square"></a>
-  <img alt="Made in Brazil" src="https://img.shields.io/badge/made%20in-Brazil%20%F0%9F%87%A7%F0%9F%87%B7-009C3B?style=flat-square&labelColor=FFDF00">
+  <a href="https://github.com/rustsl-labs/callvote-rustsl/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/release-v6.9.0-E8622C?style=flat"></a>
+  <a href="https://github.com/rustsl-labs/callvote-rustsl/actions/workflows/build.yml"><img alt="Build" src="https://github.com/rustsl-labs/callvote-rustsl/actions/workflows/build.yml/badge.svg"></a>
+  <a href="https://github.com/rustsl-labs/rust-sl"><img alt="rust-sl 1.4.0 or newer" src="https://img.shields.io/badge/rust--sl-1.4.0%2B-2B2F36?style=flat"></a>
+  <img alt="Made in Brazil" src="https://img.shields.io/badge/made%20in-Brazil%20%F0%9F%87%A7%F0%9F%87%B7-009C3B?style=flat&labelColor=FFDF00">
 </p>
 
 Players call votes, everybody answers with a key or a command, and the server does what they want.
